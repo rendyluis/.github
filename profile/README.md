@@ -66,6 +66,16 @@
       </p>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🧾 KitaPOS — Multi-Outlet Point of Sale Platform</h3>
+      <p><i>Fullstack &amp; Mobile Developer • <a href="https://kitapos.kitalab.online">kitapos.kitalab.online</a></i></p>
+      <p>Platform kasir <b>multi-merchant &amp; multi-outlet</b> berbasis web dan mobile (<b>offline-first</b> Flutter dengan sinkronisasi transaksi Isar), manajemen shift, pemotongan stok bahan otomatis per outlet, serta cetak struk Bluetooth thermal.</p>
+      <p>
+        <code>Laravel</code> <code>Vue.js</code> <code>Nuxt 3</code> <code>Flutter</code> <code>Isar</code> <code>MySQL</code> <code>REST API</code>
+      </p>
+    </td>
+  </tr>
 </table>
 
 ---
