@@ -1,7 +1,3 @@
-<!-- Header Banner -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B132B,50:1C2541,100:0F766E&height=210&section=header&text=Rendy%20Luis&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Fullstack%20%26%20GIS%20Developer%20%E2%80%A2%20Makassar%2C%20Indonesia&descAlignY=62&descSize=17" alt="Rendy Luis Banner" width="100%" />
-</p>
 
 <!-- Typing Animation -->
 <p align="center">
@@ -27,8 +23,6 @@
 <br/>
 
 > [!NOTE]
-> **Untuk Rekruter & Tim Teknis:**  
-> Halaman ini adalah *portfolio hub* milik **Rendy Luis** (S1 Sistem Informasi, Universitas Hasanuddin).  
 > Seluruh kode sumber utama, *commit history*, dan proyek aktif tersedia di akun pribadi 👉 **[github.com/CEFra](https://github.com/CEFra)**.
 
 ---
