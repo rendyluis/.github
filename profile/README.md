@@ -105,7 +105,8 @@
 ## 📊 Aktivitas & Statistik GitHub (`@CEFra`)
 
 <p align="center">
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=CEFra&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CEFra&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=CEFra&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
+  <img height="170em" src="https://streak-stats.demolab.com?user=CEFra&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
 </p>
 
 <!-- Footer Wave -->
